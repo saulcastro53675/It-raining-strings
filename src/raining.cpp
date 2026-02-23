@@ -1,5 +1,7 @@
 #include <string>
-
-std::string hello() {
-   return "Hello World!";
-}
+#include <vector>
+#include <algorithm>
+using namespace std;
+string con = "yes";
+vector<string> businesses();
+string name();

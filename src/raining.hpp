@@ -1,5 +1,8 @@
 #pragma once
 
 #include <string>
-
-std::string hello();
+#include <vector>
+#include <algorithm>
+using namespace std;
+vector<string> businesses();
+string name();
